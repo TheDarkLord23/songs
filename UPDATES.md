@@ -25,4 +25,6 @@ If there are new Cattegories add them in code
 
 Save everything and push the changes to GitHub
 
-Download all files as a folder and replace the Pesnarka.zip in the cloud so it includes all files and change the link in the "Download all" Btn
+Download all files as a folder and replace the Pesnarka.zip in the cloud so is stays as a backup
+
+The "Download all" button is linked to the folder, not the .zip so no change needed there
